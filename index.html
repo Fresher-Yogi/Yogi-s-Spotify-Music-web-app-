@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Spotify - Web Player: Music for everyone </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="icon" type="image/x-icon" href="Spotify_favicon.ico">
+
+
+</head>
+
+<body>
+
+    <div class="container flex bg-black">
+        <div class="left border">
+            <div class="bg-grey rounded m1 p1">
+                <div class="flex">
+                    <div class="logo invert  ">
+                        <img src="logo.svg" alt="">
+                    </div>
+
+                    <div id="cross">
+                        <img class="svgs invert" src="Cross.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="home">
+                    <ul class="invert">
+                        <li><img src="home.svg" alt="home">Home</li>
+                        <li><img src="search.svg" alt="searchbar">Search</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="library bg-grey rounded m1 p1">
+                <div class="library-nav invert invert2">
+                    <div class="library-svg">
+                        <svg width="34px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path fill="rgb(0, 0, 0)"
+                                d="M384 512L96 512c-53 0-96-43-96-96L0 96C0 43 43 0 96 0L400 0c26.5 0 48 21.5 48 48l0 288c0 20.9-13.4 38.7-32 45.3l0 66.7c17.7 0 32 14.3 32 32s-14.3 32-32 32l-32 0zM96 384c-17.7 0-32 14.3-32 32s14.3 32 32 32l256 0 0-64-256 0zm32-232c0 13.3 10.7 24 24 24l176 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-176 0c-13.3 0-24 10.7-24 24zm24 72c-13.3 0-24 10.7-24 24s10.7 24 24 24l176 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-176 0z" />
+                        </svg>
+                        Your Library
+                    </div>
+                    <span> + </span>
+
+                </div>
+
+                <div class="songlist">
+                    <ul class="justify-center">
+
+                        <!-- <li class="flex rounded ">
+                            <img class="svgs" src="music.svg" alt="">
+                            <div class="info">
+                                <p class="songname one">Song Name</p>
+                                <p class="singer">Yogi</p>
+                            </div>
+                            <div class="playnow flex items-center">
+                                <p> Play Now</p>
+                                <img class="svgs cursor" src="play.svg" alt="">
+                            </div>
+                        </li> -->
+
+                    </ul>
+                </div>
+
+
+
+                <div class="footer">
+
+                    <div>
+
+                        <div class="footer-items ">
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety & Privacy Center</a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+                            </div>
+                        </div>
+
+                        <a href="https://www.spotify.com/legal/cookies-policy/" target="_blank" rel="noopener"> Cookies
+                            Policy </a>
+
+                    </div>
+
+
+                    <div class="footer-lang invert">
+                        <button>
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                                    <path
+                                        d="M8.152 16H8a8 8 0 1 1 .152 0m-.41-14.202c-.226.273-.463.713-.677 1.323-.369 1.055-.626 2.496-.687 4.129h3.547c-.06-1.633-.318-3.074-.687-4.129-.213-.61-.45-1.05-.676-1.323-.194-.235-.326-.285-.385-.296h-.044c-.055.007-.19.052-.391.296M4.877 7.25c.062-1.771.34-3.386.773-4.624q.148-.427.329-.806a6.51 6.51 0 0 0-4.436 5.43zm-3.334 1.5a6.51 6.51 0 0 0 4.436 5.43 8 8 0 0 1-.33-.806c-.433-1.238-.71-2.853-.772-4.624zm4.835 0c.061 1.633.318 3.074.687 4.129.214.61.451 1.05.677 1.323.202.244.336.29.391.297l.044-.001c.06-.01.19-.061.385-.296.226-.273.463-.713.676-1.323.37-1.055.626-2.496.687-4.129zm5.048 0c-.061 1.771-.339 3.386-.772 4.624q-.123.353-.268.674a6.5 6.5 0 0 0 4.071-5.298zm3.031-1.5a6.51 6.51 0 0 0-4.071-5.298q.145.322.268.674c.433 1.238.711 2.853.772 4.624z">
+                                    </path>
+                                </svg>
+                            </span>
+                            English
+                        </button>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="right border bg-grey rounded m1 p1">
+            <div class="heading">
+                <div class="nav">
+
+                    <div class="Hambargar flex justify-center align-items">
+                        <img class="svgs invert" src="Hambarger.svg" alt="">
+
+                        <svg class="svgs cursor invert" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(0, 0 , 0)"
+                                d="M201.4 297.4C188.9 309.9 188.9 330.2 201.4 342.7L361.4 502.7C373.9 515.2 394.2 515.2 406.7 502.7C419.2 490.2 419.2 469.9 406.7 457.4L269.3 320L406.6 182.6C419.1 170.1 419.1 149.8 406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3L201.3 297.3z" />
+                        </svg>
+
+                        <svg class="svgs cursor invert" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(0, 0 , 0)"
+                                d="M439.1 297.4C451.6 309.9 451.6 330.2 439.1 342.7L279.1 502.7C266.6 515.2 246.3 515.2 233.8 502.7C221.3 490.2 221.3 469.9 233.8 457.4L371.2 320L233.9 182.6C221.4 170.1 221.4 149.8 233.9 137.3C246.4 124.8 266.7 124.8 279.2 137.3L439.2 297.3z" />
+                        </svg>
+                    </div>
+
+                </div>
+
+                <div class="buttons invert">
+                    <button class="cursor" id="btn1"> Sign up </button>
+                    <button class="cursor" id="btn2"> Log in </button>
+                </div>
+            </div>
+
+
+
+
+            <div class="spotifyplaylist rounded">
+                <h2 class="invert"> Spotify Playlists </h2>
+
+                <div class="card-container flex">
+
+
+                    <div data-folder="CS" class="card">
+                        <img class="" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-UDr1_Xrr1huStEnGwELRxEGhqgk-9RuzxtPhl8wEGtak1EpsjUwfg2w1mClOVIRPkqG2VNiM5CWZw61dLhEnhPtPgF_Eg4ccscgOFjo&s=10" alt="">
+                        <h3 class="invert items-center">Happy Hits</h3>
+                        <p class="invert"> Hits to boost your mood and fill u with joy... </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div data-folder="NCS" class="card">
+                        <img class="" src="https://a10.gaanacdn.com/gn_img/artists/zLp36v3rGe/Lp36BL5v3r/size_m_1720183611.jpg" alt="">
+                        <h3 class="invert items-center">Happy Hits</h3>
+                        <p class="invert"> Hits to boost your mood and fill u with joy... </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div> 
+
+
+                    
+                    <div data-folder="Shreya" class="card">
+                        <img class="" src="Assets/Shreya/Shreya.jpg" alt="">
+                        <h3 class="invert items-center">The Nigtangle </h3>
+                        <p class="invert"> Enjoy the Songs of Nightangle of India </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div data-folder="Arijit" class="card">
+                        <img class="" src="Assets/Arijit/Arijit.jpg" alt="">
+                        <h3 class="invert items-center">Arijit Singh's Song</h3>
+                        <p class="invert"> Enjoy the Arijit's best Songs.. </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div>
+              
+
+
+                      <div data-folder="Atif" class="card">
+                        <img class="" src="Assets/Atif/Atif.jpeg" alt="">
+                        <h3 class="invert items-center">Atif Hits</h3>
+                        <p class="invert"> Atif's Hit Songs ... </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div>
+
+                      <div data-folder="Vishal" class="card">
+                        <img class="" src="Assets/Vishal/Vishal.jpeg" alt="">
+                        <h3 class="invert items-center">Vishal Mishra</h3>
+                        <p class="invert"> Vishal Mishra's sweets </p>
+
+                        <div class="hidden-div">
+                            <svg class="svgs invert hidden" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640">
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                            </svg>
+                        </div>
+                    </div>
+
+
+
+
+
+
+
+
+
+                </div>
+            </div>
+
+
+
+            <div class="playback">
+
+                <div class="seekbar  cursor">
+                    <div class="seek rounded"> </div>
+                    <div class="circle"> </div>
+                </div>
+
+
+                <div class="musicplayer items-center rounded">
+
+                    <div class="songinfo"> </div>
+
+                    <div class="songbtn">
+
+                        <svg id="previous" class="svgs cursor" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M491 100.8C478.1 93.8 462.3 94.5 450 102.6L192 272.1L192 128C192 110.3 177.7 96 160 96C142.3 96 128 110.3 128 128L128 512C128 529.7 142.3 544 160 544C177.7 544 192 529.7 192 512L192 367.9L450 537.5C462.3 545.6 478 546.3 491 539.3C504 532.3 512 518.8 512 504.1L512 136.1C512 121.4 503.9 107.9 491 100.9z" />
+                        </svg>
+
+
+
+                        <svg id="play" class="svgs cursor" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M187.2 100.9C174.8 94.1 159.8 94.4 147.6 101.6C135.4 108.8 128 121.9 128 136L128 504C128 518.1 135.5 531.2 147.6 538.4C159.7 545.6 174.8 545.9 187.2 539.1L523.2 355.1C536 348.1 544 334.6 544 320C544 305.4 536 291.9 523.2 284.9L187.2 100.9z" />
+                        </svg>
+
+
+                        <svg id="next" class="svgs cursor" xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                            d="M149 100.8C161.9 93.8 177.7 94.5 190 102.6L448 272.1L448 128C448 110.3 462.3 96 480 96C497.7 96 512 110.3 512 128L512 512C512 529.7 497.7 544 480 544C462.3 544 448 529.7 448 512L448 367.9L190 537.5C177.7 545.6 162 546.3 149 539.3C136 532.3 128 518.7 128 504L128 136C128 121.3 136.1 107.8 149 100.8z" />
+                        </svg>
+
+                    </div>
+
+                    <div class="songduration"> </div>
+
+                    <div class="AudioBar">
+                        <img id="VolumeDown" class="svgs invert" src="novolume.svg" alt="">
+                        <img id="VolumeUp" class="svgs invert" src="volume.svg" alt="">
+                        <input type="range" name="" min="0" max="100" id="">
+                    </div>
+                    
+                </div>
+
+
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+    </div>
+
+    <script src="script.js"> </script>
+</body>
+
+</html>
+
